@@ -34,6 +34,8 @@ for page in FILES:
         if parsed.scheme or parsed.netloc or link.startswith("//") or parsed.path.startswith("/"):
             continue
         target = (page.parent / unquote(parsed.path)).resolve() if parsed.path else page
+        if target.is_dir():
+            target = target / "index.html"
         if not target.is_relative_to(ROOT):
             errors.append(f"Unsafe URL {page.name}: {link}")
         elif not target.is_file():
