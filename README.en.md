@@ -21,6 +21,6 @@ This project creates **code-driven animated browser pages**, not photorealistic 
 Gemini Canvas official overview: https://gemini.google/us/overview/canvas/
 Gemini Canvas help: https://support.google.com/gemini/answer/16047321
 
-**Created by AI 酋长 Andy / 星觉科技** — [Website](https://metaver.vip/) · [Company](https://www.a6no1.cn/) · [GitHub](https://github.com/AIPMAndy)
+**Created by AI酋长Andy / 星觉科技** — [Website](https://metaver.vip/) · [Company](https://www.a6no1.cn/) · [GitHub](https://github.com/AIPMAndy)
 
 Not affiliated with Google. Licensed under MIT.
