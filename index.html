@@ -22,19 +22,35 @@
 <meta name="twitter:title" content="Gemini Canvas Video Kit · 视频分镜与提示词工作室">
 <meta name="twitter:description" content="从主题生成五段分镜与中英文提示词，查看可播放示例，下载 Markdown、PDF 并验收录屏。">
 <meta name="twitter:image" content="https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/Gemini-Canvas-Video-Kit-share.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gemini Canvas Video Kit · 视频分镜与提示词工作室", "url": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/", "description": "从主题生成五段分镜与中英文提示词，查看可播放示例，下载 Markdown、PDF 并验收录屏。", "inLanguage": ["zh-CN", "en"], "image": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/Gemini-Canvas-Video-Kit-share.png", "author": {"@type": "Person", "name": "Andy", "url": "https://metaver.vip/", "sameAs": ["https://github.com/AIPMAndy"]}, "operatingSystem": "Any", "applicationCategory": "MultimediaApplication"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gemini Canvas Video Kit · 视频分镜与提示词工作室","url":"https://aipmandy.github.io/Gemini-Canvas-Video-Kit/","description":"从主题生成五段分镜与中英文提示词，查看可播放示例，下载 Markdown、PDF 并验收录屏。","inLanguage":["zh-CN","en"],"image":"https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/Gemini-Canvas-Video-Kit-share.png","author":{"@type":"Person","name":"Andy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy"]},"operatingSystem":"Any","applicationCategory":"MultimediaApplication","subjectOf":{"@type":"Question","name":"如何生成 15 秒竖屏分镜？可以直接下载视频吗？","acceptedAnswer":{"@type":"Answer","text":"Gemini Canvas Video Kit 会生成五镜提示词，可复制或下载 Markdown。选择社媒短片、15 秒和 9:16，五镜分别为 2、2、6、3、2 秒。生成页面、预览和录屏需要另行完成。"}}}</script>
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/gemini-canvas-video-kit.css">
 <link rel="preload" as="script" href="assets/interface.js">
 <link rel="preload" as="script" href="assets/gemini-canvas-video-kit.js">
 <link rel="expect" href="#localized-ui" blocking="render">
+
+<link rel="alternate" type="text/markdown" href="https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/usage.md" title="Gemini-Canvas-Video-Kit · Markdown">
+<link rel="alternate" type="application/json" href="https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/usage.json" title="Gemini-Canvas-Video-Kit · JSON">
+<style>
+main noscript p{margin-block:1rem;line-height:1.65}
+main noscript a,#brief-load a{text-decoration:underline;text-underline-offset:4px}
+.reading-note{border-top:1px solid var(--line);padding-block:clamp(24px,4vw,48px);line-height:1.65;overflow-wrap:anywhere}
+.reading-note h2{max-width:36em;font-size:clamp(21px,2.3vw,32px);line-height:1.34;letter-spacing:-.02em}
+.reading-note p{max-width:52em;color:inherit;margin-top:12px}
+.reading-note details{margin:10px 0;border:0;padding:0}
+.reading-note summary{width:fit-content;min-height:44px;padding:9px 0;color:inherit}
+.reading-note a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:inherit;padding-inline:2px}
+.reading-note .reading-links{font-size:15px;display:flex;align-items:center;flex-wrap:wrap;gap:0 12px}
+.reading-note .reading-links span{color:var(--muted)}
+.reading-note .reading-links a:focus-visible,.reading-note summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+</style>
 </head><body data-project="Gemini-Canvas-Video-Kit">
 <a href="#main" class="skip"><span  data-en="Skip to content">跳到内容</span></a>
 <header class="mast wrap" id="top">
 <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect rx="10" width="36" height="36" fill="#07594c"/><path fill="#ffce67" d="M6 17Q17 16 18 5Q19 16 30 17Q19 18 18 30Q17 18 6 17Z"/></svg>Gemini Canvas Video Kit</a>
 <nav><a href="#studio" class=""><span  data-en="Studio">工作室</span></a><a href="#how" class=""><span  data-en="Steps">步骤</span></a><a href="#demos" class=""><span  data-en="Examples">演示</span></a><a href="#about" class=""><span  data-en="About">说明</span></a><a href="review.html" class=""><span  data-en="Review ↗">成片验收 ↗</span></a></nav>
 <button type="button" class="language" id="language" lang="en" aria-label="Switch to English">EN</button>
-</header><main id="main" class="wrap">
+</header><main id="main" class="wrap"><noscript><p>交互工具需要 JavaScript。可直接阅读<a href="#usage">输入与输出说明</a>或<a href="assets/usage.json">查看 JSON 示例</a>。</p></noscript>
 <section id="home" class="lead"><h1><span data-en="Plan a video">为你的视频</span><wbr><span data-en=" in five shots">排好五个镜头</span></h1>
 <p  data-en="Describe a topic, copy your prompt to Gemini Canvas on the web, then preview and record the animated page.">写下主题，复制提示词到 Gemini 网页版 Canvas。检查生成的动画网页，再全屏录制。</p></section>
 <section id="studio">
@@ -77,7 +93,14 @@
 </section><section id="faq" class="block">
 <h2  data-en="Questions">常见问题</h2>
 <details><summary  data-en="Do I need an API key or a CLI?">要安装命令行工具或申请密钥吗？</summary><p  data-en="No. Paste the prompt into Canvas on the Gemini website. Results depend on the generated code, browser and access on your account.">不需要。把生成的提示词粘贴到 Gemini 网页版 Canvas。输出质量与实际可用性取决于你的浏览器、账户和 Gemini 的生成结果。</p></details><details><summary  data-en="How do I get an MP4?">怎样拿到 MP4？</summary><p  data-en="Preview the timed webpage in Canvas and capture playback with your screen recorder or OBS. This tool creates the prompt.">让 Canvas 生成可播放的网页，预览无误后用系统录屏或 OBS 录制。本站只生成提示词。</p></details><details><summary  data-en="Will it narrate the video?">能自动配音吗？</summary><p  data-en="Start with timed captions. Browser speech is experimental and recorders may miss it. Record a separate voice track if needed.">优先保证字幕和画面同步。浏览器朗读是实验功能，录屏可能没有声音，建议另录旁白和混音。</p></details><details><summary  data-en="How do I avoid jump cuts?">怎样避免镜头断层？</summary><p  data-en="Spell out the input, click, delay and result. Check continuity, subtitle placement, sources and the actual outcome.">把输入、点击、等待和结果写清楚。核验时间轴连续、字幕不遮挡界面，再检查素材来源和真实效果。</p></details>
-</section></main>
+</section><section id="usage" class="reading-note" aria-labelledby="usage-title">
+<h2 id="usage-title"><span data-en="Can I download a 15-second vertical video from the planner?">如何生成 15 秒竖屏分镜？可以直接下载视频吗？</span></h2>
+<p data-en="Select the social preset, 15 seconds and 9:16 for a five-shot prompt with 2, 2, 6, 3 and 2 seconds per shot. Copy or save Markdown. Page generation and screen recording are separate steps.">Gemini Canvas Video Kit 会生成五镜提示词，可复制或下载 Markdown。选择社媒短片、15 秒和 9:16，五镜分别为 2、2、6、3、2 秒。生成页面、预览和录屏需要另行完成。</p>
+<details><summary><span data-en="Limits and troubleshooting">使用限制与排错</span></summary>
+<p data-en="The planner supports 15, 30, 45 or 60 seconds in 9:16 or 16:9. Local planning needs no login or key. External access to Gemini may require an account. The separate review tool accepts 10–300 whole seconds and exports TXT. An empty topic leaves a placeholder. Changing the topic leaves other defaults in place. Review each field and clear the evidence if none is available. Invalid review durations disable copy and download until corrected.">工作室支持 15、30、45、60 秒和 9:16、16:9。生成提示词无需登录或密钥。进入外部 Gemini 服务受其账号和可用性限制。验收页接受 10 至 300 的整数秒，导出 TXT。 主题为空时会保留占位提示。改主题时，其他预填内容不会一起替换。请逐项检查，缺少素材时清空证据。验收时长无效会禁用复制和下载，请改成范围内的整数。</p></details>
+<div class="reading-links"><a href="review.html"><span data-en="Review checklist">人工验收</span></a><span data-en="Read examples">可读示例</span><a href="assets/usage.md">Markdown</a><a href="assets/usage.json">JSON</a><a href="llms.txt">llms.txt</a></div>
+</section>
+</main>
 <footer class="credit wrap"><strong>Andy</strong>
 <div class="contacts">
 <span><span  data-en="WeChat">微信</span> <b id="wechat">AIPMAndy</b> <button type="button" data-copy="wechat"><span  data-en="Copy">复制</span></button></span>

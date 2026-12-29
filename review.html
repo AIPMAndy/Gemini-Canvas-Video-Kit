@@ -22,16 +22,32 @@
 <meta name="twitter:title" content="成片验收 · Gemini Canvas Video Kit">
 <meta name="twitter:description" content="核对视频时间轴，记录十二项人工检查并导出返工任务。">
 <meta name="twitter:image" content="https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/Gemini-Canvas-Video-Kit-share.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "成片验收 · Gemini Canvas Video Kit", "url": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/review.html", "description": "核对视频时间轴，记录十二项人工检查并导出返工任务。", "inLanguage": ["zh-CN", "en"], "image": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/Gemini-Canvas-Video-Kit-share.png", "author": {"@type": "Person", "name": "Andy", "url": "https://metaver.vip/", "sameAs": ["https://github.com/AIPMAndy"]}, "operatingSystem": "Any", "applicationCategory": "MultimediaApplication"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"成片验收 · Gemini Canvas Video Kit","url":"https://aipmandy.github.io/Gemini-Canvas-Video-Kit/review.html","description":"核对视频时间轴，记录十二项人工检查并导出返工任务。","inLanguage":["zh-CN","en"],"image":"https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/Gemini-Canvas-Video-Kit-share.png","author":{"@type":"Person","name":"Andy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy"]},"operatingSystem":"Any","applicationCategory":"MultimediaApplication","subjectOf":{"@type":"Question","name":"验收单能自动判断视频合格吗？","acceptedAnswer":{"@type":"Answer","text":"这份验收单记录 12 项人工自查。输入 10 至 300 的整数秒，逐项检查，再导出 TXT 返工单。勾选完成不代表素材来源、授权或成片质量已核实。"}}}</script>
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/review.css">
+
+<link rel="alternate" type="text/markdown" href="https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/usage.md" title="Gemini-Canvas-Video-Kit · Markdown">
+<link rel="alternate" type="application/json" href="https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/usage.json" title="Gemini-Canvas-Video-Kit · JSON">
+<style>
+main noscript p{margin-block:1rem;line-height:1.65}
+main noscript a,#brief-load a{text-decoration:underline;text-underline-offset:4px}
+.reading-note{border-top:1px solid var(--line);padding-block:clamp(24px,4vw,48px);line-height:1.65;overflow-wrap:anywhere}
+.reading-note h2{max-width:36em;font-size:clamp(21px,2.3vw,32px);line-height:1.34;letter-spacing:-.02em}
+.reading-note p{max-width:52em;color:inherit;margin-top:12px}
+.reading-note details{margin:10px 0;border:0;padding:0}
+.reading-note summary{width:fit-content;min-height:44px;padding:9px 0;color:inherit}
+.reading-note a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:inherit;padding-inline:2px}
+.reading-note .reading-links{font-size:15px;display:flex;align-items:center;flex-wrap:wrap;gap:0 12px}
+.reading-note .reading-links span{color:var(--muted)}
+.reading-note .reading-links a:focus-visible,.reading-note summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+</style>
 </head><body data-project="Gemini-Canvas-Video-Kit">
 <a href="#main" class="skip"><span  data-en="Skip to content">跳到内容</span></a>
 <header class="mast wrap" id="top">
 <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect rx="10" width="36" height="36" fill="#07594c"/><path fill="#ffce67" d="M6 17Q17 16 18 5Q19 16 30 17Q19 18 18 30Q17 18 6 17Z"/></svg>Gemini Canvas Video Kit</a>
 <nav><a href="index.html" class=""><span  data-en="← Prompt studio">← 返回工作室</span></a><a href="pdf/Gemini-Canvas-Video-Kit-guide.pdf" class=""><span  data-en="PDF · Chinese ↗">原版 PDF ↗</span></a></nav>
 <button type="button" class="language" id="language" lang="en" aria-label="Switch to English">EN</button>
-</header><main class="wrap" id="main"><section class="lead">
+</header><main class="wrap" id="main"><noscript><p>交互工具需要 JavaScript。可直接阅读<a href="#usage">输入与输出说明</a>或<a href="assets/usage.json">查看 JSON 示例</a>。</p></noscript><section class="lead">
 <h1  data-en="Review a video and plan fixes">检查成片，列出返工项</h1><p  data-en="Watch your recording and tick each item yourself. This page saves notes locally and drafts a revision prompt. It never uploads or inspects your footage.">边回看录屏边勾选。本站只在本机保存记录并整理返工提示词，不会上传素材或自动判断成片质量。</p></section>
 <div class="review-grid"><section>
 <h2  data-en="01 / Project">01 / 作品信息</h2>
@@ -50,6 +66,13 @@
 <div class="actions"><button id="copy" class="main" data-copy="output"><span  data-en="Copy revision prompt">复制返工提示词</span></button>
 <button id="download"><span  data-en="Export TXT">导出 TXT 验收单</span></button><button id="reset"><span  data-en="Clear local review">清空本机记录</span></button></div>
 <p id="status" role="status"></p></section>
+<section id="usage" class="reading-note" aria-labelledby="usage-title">
+<h2 id="usage-title"><span data-en="Does a checklist prove the video is ready?">验收单能自动判断视频合格吗？</span></h2>
+<p data-en="The TXT brief records 12 manual checks. Enter a whole duration from 10 to 300 seconds. Ticking a box cannot verify the source, permissions or video quality.">这份验收单记录 12 项人工自查。输入 10 至 300 的整数秒，逐项检查，再导出 TXT 返工单。勾选完成不代表素材来源、授权或成片质量已核实。</p>
+<details><summary><span data-en="Limits and troubleshooting">使用限制与排错</span></summary>
+<p data-en="Copy and download are disabled for invalid durations. Supply a public HTTPS source or choose concept mode. Review notes can persist in this browser. Omit private details.">时长无效时不能复制或下载。缺少公开 HTTPS 来源时请补充链接，或选概念演示。记录可能保存在本机浏览器，请勿填入敏感资料。</p></details>
+<div class="reading-links"><a href="./#studio"><span data-en="Prompt studio">回到提示词工作室</span></a><span data-en="Read examples">可读示例</span><a href="assets/usage.md">Markdown</a><a href="assets/usage.json">JSON</a><a href="llms.txt">llms.txt</a></div>
+</section>
 </main>
 <footer class="credit wrap"><strong>Andy</strong>
 <div class="contacts">

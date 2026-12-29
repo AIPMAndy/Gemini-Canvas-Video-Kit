@@ -1,52 +1,35 @@
-# Gemini Canvas Video Kit
+# Gemini-Canvas-Video-Kit
 
-> 只用 Gemini 网页版 Canvas，把一句话做成可录屏的网页视频。含提示词工作室、演示与 PDF。非 Google 官方。
+> Gemini Canvas Video Kit 会生成五镜提示词，可复制或下载 Markdown。选择社媒短片、15 秒和 9:16，五镜分别为 2、2、6、3、2 秒。生成页面、预览和录屏需要另行完成。
 
+## 如何生成 15 秒竖屏分镜？可以直接下载视频吗？
+
+Select the social preset, 15 seconds and 9:16 for a five-shot prompt with 2, 2, 6, 3 and 2 seconds per shot. Copy or save Markdown. Page generation and screen recording are separate steps.
+
+- [使用说明 · Markdown](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/usage.md)
+- [输入与预期输出 · JSON](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/assets/usage.json)
+- [提示词工作室](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/#studio)
+- [人工验收与返工单](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/review.html)
+- [时间分配逻辑](https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit/blob/42e2887763c4f27c84bf3513db4cba2ad08c3e80/assets/gemini-canvas-video-kit.js)
+- [验收规则](https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit/blob/42e2887763c4f27c84bf3513db4cba2ad08c3e80/assets/review.js)
+
+工作室支持 15、30、45、60 秒和 9:16、16:9。生成提示词无需登录或密钥。进入外部 Gemini 服务受其账号和可用性限制。验收页接受 10 至 300 的整数秒，导出 TXT。
+
+主题为空时会保留占位提示。改主题时，其他预填内容不会一起替换。请逐项检查，缺少素材时清空证据。验收时长无效会禁用复制和下载，请改成范围内的整数。
+
+## 页面与资源
+
+- [在线工具](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/)
+- [知识科普示例](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/examples/knowledge-explainer.html)
+- [产品演示](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/examples/launch-showcase.html)
+- [快速上手](https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit/blob/main/docs/quickstart.md)
+
+本项目独立开发，与 Google 无官方隶属关系。
 - 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
 - 开源仓库：https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit
-- 在线地址：https://aipmandy.github.io/Gemini-Canvas-Video-Kit/
 - 许可：MIT
-- 语言：中文（zh-CN）
-- 最近更新：2026-11-23
-
-## 这是什么
-
-不用 CLI · 不用 API Key · 不用安装插件 · 中文优先 · 开箱即用
-打开提示词工作室./index.html · 成片验收与返工工作台./review.html · 30 秒完整演示./examples/launch-showcase.html · 5 分钟入门./docs/quickstart.md · English./README.en.md
-
-## 主要页面
-
-- [15 秒知识科普示例 · Gemini Canvas Video Kit](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/examples/knowledge-explainer.html)
-- [30 秒可录制产品 Demo · Gemini Canvas Video Kit](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/examples/launch-showcase.html)
-- [Gemini Canvas Video Kit · 一句话做完整视频](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/)
-- [视频成片验收与返工清单｜Gemini Canvas Video Kit](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/review.html)
-
-## 内容目录
-
-- 精美 PDF 电子书
-- 在线网站 / Live Website
-- 为什么做
-- 只需四步
-- 成片验收与返工工作台（2026-11-23 新增）
-- 能做什么
-- 这个项目实际包含
-- 视频质量基线
-- 关于声音与导出，必须先说清楚
-- 常见问题（FAQ）
-- 原始资料与参考
-- 作者与合作
-
-## 关键事实
-
-- 名称：Gemini Canvas Video Kit
-- 类型：中文开源项目
-- 许可：MIT
-- 语言：中文
-- 最近更新：2026-11-23
-- 仓库：https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit
 
 ## 相关链接
-
 - [作者官网](https://metaver.vip/)
 - [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
 - [开源总目录](https://aipmandy.github.io/)
